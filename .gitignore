@@ -3,13 +3,20 @@
 # dependencies
 /node_modules
 /.pnp
-.pnp.js
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
 
 # testing
 /coverage
 
 # next.js
 /.next/
+.next
+.next/**
 /out/
 
 # production
@@ -25,28 +32,12 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# local env files
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
+# env files (can opt-in for committing if needed)
+.env*
 
 # vercel
 .vercel
 
 # typescript
 *.tsbuildinfo
-
-loom-sanity/node_modules
-loom-sanity/sanity.json
-loom-sanity/dist 
-
-# Logs
-loom-sanity/logs
-loom-sanity/*.log
-
-# Coverage directory used by tools like istanbul
-loom-sanity/coverage
-
-
-
+next-env.d.ts
