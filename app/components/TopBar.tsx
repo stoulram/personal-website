@@ -63,12 +63,14 @@ export function TopBar() {
             >
               Home
             </Link>
-            <Link
-              href="/blogs"
+            <a
+              href="http://35.237.138.202/index.php/Main_Page"
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-xl px-3 py-2 text-zinc-700 transition hover:bg-black/5 dark:text-zinc-200 dark:hover:bg-white/10"
             >
               Blogs
-            </Link>
+            </a>
             <Link
               href="/pictures"
               className="rounded-xl px-3 py-2 text-zinc-700 transition hover:bg-black/5 dark:text-zinc-200 dark:hover:bg-white/10"
@@ -112,13 +114,15 @@ export function TopBar() {
                   >
                     Home
                   </Link>
-                  <Link
-                    href="/blogs"
+                  <a
+                    href="http://35.237.138.202/index.php/Main_Page"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     onClick={() => setOpen(false)}
                     className="rounded-xl px-3 py-2 text-zinc-800 transition hover:bg-black/5 dark:text-zinc-100 dark:hover:bg-white/10"
                   >
                     Blogs
-                  </Link>
+                  </a>
                   <Link
                     href="/pictures"
                     onClick={() => setOpen(false)}
